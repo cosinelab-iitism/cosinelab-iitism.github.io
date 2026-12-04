@@ -7,8 +7,8 @@ export default function Footer() {
 
   const socialLinks = {
     facebook: "https://facebook.com/yourpage",
-    linkedin: "https://linkedin.com/in/yourprofile",
-    github: "https://github.com/yourusername",
+    linkedin: "https://www.linkedin.com/company/106708685/",
+    github: "https://github.com/cosinelab-iitism",
     twitter: "https://twitter.com/yourhandle",
   };
 

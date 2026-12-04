@@ -21,13 +21,6 @@ export const ongoingProjects = [
     image: jcsti,
   },
   {
-    title: "Improving The Performance of IEEE 802.11ah UAV Networks In Mission-Critical Defense Environments",
-    description:
-      "Building a comprehensive framework for enhancing the performance of IEEE 802.11ah UAV networks in mission-critical defense environments.",
-    sponsor: "NMICPS TiHAN-IIT Hyderabad",
-    image: tihan,
-  },
-  {
     title: "Revolutionizing Autonomous Navigation through Occlusion-Resilient Autonomous Driving Using Intelligent Perception Systems",
     description:
       "Developing occlusion-resilient autonomous driving algorithms using intelligent perception systems.",
@@ -41,6 +34,16 @@ export const ongoingProjects = [
     sponsor: "IIT (ISM) Dhanbad (Seed Grant / FRS)",
     image: cosineBg,
   },
+].map((p) => ({ ...p, slug: slugify(p.title) }));
+
+export const completedProjects = [
+  {
+    title: "Improving The Performance of IEEE 802.11ah UAV Networks In Mission-Critical Defense Environments",
+    description:
+      "Building a comprehensive framework for enhancing the performance of IEEE 802.11ah UAV networks in mission-critical defense environments.",
+    sponsor: "NMICPS TiHAN-IIT Hyderabad",
+    image: tihan,
+  },
   {
     title: "AI-Powered Vision Systems for Low-light and Low-visibility Underground Mining Environments",
     description:
@@ -48,9 +51,6 @@ export const ongoingProjects = [
     sponsor: "TEXMiN Foundation (DST TIH)",
     image: texmin,
   },
-].map((p) => ({ ...p, slug: slugify(p.title) }));
-
-export const completedProjects = [
   {
     title: "Special Lab Establishment grant",
     description:
